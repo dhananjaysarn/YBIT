@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333333;
+}
+
+.text-campus {
+    color: #003366; 
+}
+
+.text-gold {
+    color: #d4af37; 
+}
+
+.bg-campus {
+    background-color: #003366;
+}
+
+.stat-box {
+    background: linear-gradient(135deg, #003366 0%, #001f40 100%);
+    border-radius: 16px;
+    color: #ffffff;
+    box-shadow: 0 8px 24px rgba(0, 51, 102, 0.15);
+}
+
+.portal-card {
+    background: #ffffff;
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.portal-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 38px rgba(0, 51, 102, 0.12);
+}
+
+.icon-shape {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+}
+
+.room-box {
+    border: 2px solid #dee2e6;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    background-color: #ffffff;
+}
+
+.room-box:hover {
+    border-color: #003366;
+    background-color: #f8fafc;
+}
+
+.navbar-campus {
+    background-color: #003366;
+    border-bottom: 4px solid #d4af37;
+}
+
+.navbar-campus .nav-link-campus {
+    color: #ffffff;
+    font-weight: 500;
+    margin: 0 10px;
+    opacity: 0.85;
+}
+
+.navbar-campus .nav-link-campus:hover, 
+.navbar-campus .nav-link-campus.active-page {
+    opacity: 1;
+    color: #d4af37;
+}
+
+.status-badge {
+    font-size: 0.75rem;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.footer-campus {
+    background-color: #001f40; 
+    border-top: 3px solid #d4af37;
+    color: #cbd5e1;
+}
+
+.footer-link {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-link:hover {
+    color: #d4af37;
+}
